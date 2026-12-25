@@ -1,0 +1,87 @@
+{
+  "Neighbours.lean": {
+    "endpoint": "repos/lean4human/L4H-20261224-160354-F479-WeissteinPathComplementOrientableGenus/issues/2",
+    "sha256": "f703ecd4b4a12644680711a198804d481d03cd4128fd9e01a2f9ae036af2aa0d",
+    "transform": "none",
+    "block": "Neighbours.lean"
+  },
+  "ArcBound.lean": {
+    "endpoint": "repos/lean4human/L4H-20261224-160354-F479-WeissteinPathComplementOrientableGenus/issues/2",
+    "sha256": "602dc17c4ef86b6e190f2201e6605deecc3935c14655735ff9ca6d914337293a",
+    "transform": "none",
+    "block": "ArcBound.lean"
+  },
+  "FaceBound.lean": {
+    "endpoint": "repos/lean4human/L4H-20261224-160354-F479-WeissteinPathComplementOrientableGenus/issues/2",
+    "sha256": "2aa35f47c7709c2704cc8c3342cd7c2a51e015eadec59cfdb045818eea65342c",
+    "transform": "none",
+    "block": "FaceBound.lean"
+  },
+  "EulerBound.lean": {
+    "endpoint": "repos/lean4human/L4H-20261224-160354-F479-WeissteinPathComplementOrientableGenus/issues/2",
+    "sha256": "ebcadb63026c639dd9d3344d0a81b0aba73b871a696a892a3d53265e35f03db7",
+    "transform": "none",
+    "block": "EulerBound.lean"
+  },
+  "ExactArcs.lean": {
+    "endpoint": "repos/lean4human/L4H-20261224-160354-F479-WeissteinPathComplementOrientableGenus/issues/comments/8042902040",
+    "sha256": "a132a66128e44936b6a2edfc4cb0434227c1185247665cf719ffd5d37205d31e",
+    "transform": "none",
+    "block": "ExactArcs.lean"
+  },
+  "OrbitSign.lean": {
+    "endpoint": "repos/lean4human/L4H-20261224-160354-F479-WeissteinPathComplementOrientableGenus/issues/comments/8044768020",
+    "sha256": "14b7cd522fd2036c435f751de241669600e2c1cb7e0ac9927af4c4b36371cc9e",
+    "transform": "none",
+    "block": "OrbitSign.lean"
+  },
+  "ArcPerm.lean": {
+    "endpoint": "repos/lean4human/L4H-20261224-160354-F479-WeissteinPathComplementOrientableGenus/issues/comments/8044768020",
+    "sha256": "62c5c5f0894e20767d2166d3888a0ba4907399168dc2b08b3bb30bc6d818e6ec",
+    "transform": "none",
+    "block": "ArcPerm.lean"
+  },
+  "EulerIntegrality.lean": {
+    "endpoint": "repos/lean4human/L4H-20261224-160354-F479-WeissteinPathComplementOrientableGenus/issues/comments/8044768020",
+    "sha256": "ec5bcc1cda8db5a92c91525fb02b7e28749f72e2179a4f91fb2f0c481ad47ebb",
+    "transform": "integrality",
+    "block": "Integral.lean"
+  },
+  "CycleTarget.lean": {
+    "endpoint": "repos/lean4human/L4H-20261223-025833-33BF-WeissteinCycleComplementOrientableGenus/contents/lean/targets/proposition/Target.lean?ref=00c9a29a54968f586cb46cbb8e7167a0f5de9fb3",
+    "sha256": "1228501142fd74c342b8e6de78429322e6633ed2004986185ce0a44829f73696",
+    "transform": "cycle_target"
+  },
+  "CycleGeometry.lean": {
+    "endpoint": "repos/lean4human/L4H-20261223-025833-33BE-WeissteinCycleComplementFirstTwentyThree/contents/lean/proofs/proposition/Modules/CycleGeometry.lean?ref=ed8f70fcae6ebf6c54e7a0e5d43056d68c7b9d5d",
+    "sha256": "a49e86ac83f01b762cb17833127a6c74529e2a1065d5253042c113e71828a72d",
+    "transform": "cycle_import"
+  },
+  "CycleBound.lean": {
+    "endpoint": "repos/lean4human/L4H-20261223-025833-33BE-WeissteinCycleComplementFirstTwentyThree/contents/lean/proofs/proposition/Modules/CycleBound.lean?ref=ed8f70fcae6ebf6c54e7a0e5d43056d68c7b9d5d",
+    "sha256": "8234af9ca447582831770147f7cc2469820c52aa6181289894fa2e0be22b030b",
+    "transform": "cycle_import"
+  },
+  "CycleWitness.lean": {
+    "endpoint": "repos/lean4human/L4H-20261223-025833-33BE-WeissteinCycleComplementFirstTwentyThree/contents/lean/proofs/proposition/Modules/CycleWitness.lean?ref=ed8f70fcae6ebf6c54e7a0e5d43056d68c7b9d5d",
+    "sha256": "c14823ae9243905727e525ef74d3e568cc89f16651581bc7f29c44f6d96762d8",
+    "transform": "cycle_import"
+  },
+  "TenModel.lean": {
+    "endpoint": "repos/lean4human/L4H-20261223-025833-33BE-WeissteinCycleComplementFirstTwentyThree/contents/lean/proofs/proposition/Modules/TenModel.lean?ref=ed8f70fcae6ebf6c54e7a0e5d43056d68c7b9d5d",
+    "sha256": "eb65c85f777d6ed3fd36aad1d4bc3335a91f27feb7113a559137750cccbdaecf",
+    "transform": "cycle_import"
+  },
+  "TriangularRotation.lean": {
+    "endpoint": "repos/lean4human/L4H-20261223-025833-33BF-WeissteinCycleComplementOrientableGenus/issues/2",
+    "sha256": "72d65176ff38b6ecd1c1d549991976e8045d7032ec5a026d6219bafbf25bc0b9",
+    "transform": "cycle_import",
+    "block": "TriangularRotation.lean"
+  },
+  "DartRotationBridge.lean": {
+    "endpoint": "repos/lean4human/L4H-20261223-025833-33BF-WeissteinCycleComplementOrientableGenus/issues/2",
+    "sha256": "44a68738b4992c4fbb864017dfb55c0ca438718c8d0ee19bd65c388f4aeec17f",
+    "transform": "cycle_import",
+    "block": "DartRotationBridge.lean"
+  }
+}
