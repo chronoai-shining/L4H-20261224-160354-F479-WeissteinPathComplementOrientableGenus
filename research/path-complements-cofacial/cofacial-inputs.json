@@ -1,0 +1,28 @@
+{
+  "Cyclic.lean": {
+    "endpoint": "repos/lean4human/L4H-20261224-160354-F479-WeissteinPathComplementOrientableGenus/issues/comments/8040296673",
+    "sha256": "cf89ca2532610a29626f3597191fe2f8587ef8cbed19a99c37c0c6d535df898d",
+    "block": "Cyclic.lean"
+  },
+  "FaceCount.lean": {
+    "endpoint": "repos/lean4human/L4H-20261224-160354-F479-WeissteinPathComplementOrientableGenus/issues/comments/8040296673",
+    "sha256": "4caa44e63cf2f687d4f68293d15987a8b0a20e74daa666cafa34b0ce590dd76d",
+    "block": "FaceCount.lean"
+  },
+  "cycle44.txt": {
+    "endpoint": "repos/austinulrigg/kn-cn-genus/contents/faces/n44.txt?ref=0103f4b7a74fca0bb3c72246ebdb7246f6661ee7",
+    "sha256": "3ca35ca8b3edbc624678d6a351759586156ef01530d84ceee95600be35701bbc"
+  },
+  "cycle56.txt": {
+    "endpoint": "repos/austinulrigg/kn-cn-genus/contents/faces/n56.txt?ref=0103f4b7a74fca0bb3c72246ebdb7246f6661ee7",
+    "sha256": "72539cf72cb8ddc457be00ae9bf5a08c0b1cac496ac508a5e8fd1710c82dbec1"
+  },
+  "cycle68.txt": {
+    "endpoint": "repos/austinulrigg/kn-cn-genus/contents/faces/n68.txt?ref=0103f4b7a74fca0bb3c72246ebdb7246f6661ee7",
+    "sha256": "4f19ded99136f3e8695897ae7f107058323424ec531862c44ba1873515fcfa81"
+  },
+  "cycle80.txt": {
+    "endpoint": "repos/austinulrigg/kn-cn-genus/contents/faces/n80.txt?ref=0103f4b7a74fca0bb3c72246ebdb7246f6661ee7",
+    "sha256": "7dd90281a5cd91de54bf8d3a655dd47443275a5b83b2d98c362b8e5f37087e42"
+  }
+}

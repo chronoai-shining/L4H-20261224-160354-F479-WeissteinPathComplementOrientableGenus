@@ -8,6 +8,11 @@ import sys
 
 directory = Path(sys.argv[1])
 sources = json.loads(Path(__file__).with_name('sources.json').read_text())
+if len(sys.argv) > 2:
+    extra = json.loads(Path(sys.argv[2]).read_text())
+    if sources.keys() & extra.keys():
+        raise ValueError('Extra source names overlap the base manifest')
+    sources.update(extra)
 responses = {}
 
 for output, source in sources.items():
@@ -31,11 +36,11 @@ for output, source in sources.items():
     if hashlib.sha256(payload).hexdigest() != source['sha256']:
         raise ValueError(f'Source digest differs for {output} at {endpoint}')
     block = payload.decode()
-    if source['transform'] == 'cycle_target':
+    if source.get('transform', 'none') == 'cycle_target':
         block = block.replace('def wishpool_target_prop', 'def cycleWishpoolTarget')
-    if source['transform'] == 'cycle_import':
+    if source.get('transform', 'none') == 'cycle_import':
         block = block.replace('import Target', 'import CycleTarget')
-    if source['transform'] == 'integrality':
+    if source.get('transform', 'none') == 'integrality':
         block = block.replace('import Excess', 'import ExactArcs')
         block = block[:block.index('theorem faceCriterion')] + 'end PathComplement\n'
     (directory / output).write_text(block)
